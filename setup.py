@@ -1,0 +1,38 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="PharmacyMS",
+    version="1.0.0",
+    description="Pharmacy Management System - A complete desktop application for pharmacy operations",
+    author="Pharmacy Dev Team",
+    author_email="dev@pharmacyms.local",
+    packages=find_packages(),
+    install_requires=[
+        "PySide6==6.6.1",
+        "SQLAlchemy==2.0.23",
+        "cryptography==41.0.7",
+        "bcrypt==4.1.1",
+        "reportlab==4.0.7",
+        "openpyxl==3.1.2",
+        "python-barcode==0.15.1",
+        "pyzbar==0.1.9",
+        "Pillow==10.1.0",
+        "python-dateutil==2.8.2",
+        "pytz==2023.3",
+        "schedule==1.2.0",
+        "pyinstaller==6.1.0",
+        "pytest==7.4.3",
+        "pytest-cov==4.1.0",
+    ],
+    python_requires='>=3.9',
+    classifiers=[
+        "Development Status :: 5 - Production/Stable",
+        "Intended Audience :: Healthcare Industry",
+        "License :: OSI Approved :: MIT License",
+        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Topic :: Office/Business :: Financial",
+        "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    ],
+)
